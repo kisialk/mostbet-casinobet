@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://example.com/index.html</loc></url>
-  <url><loc>https://example.com/official-site.html</loc></url>
-  <url><loc>https://example.com/zerkalo.html</loc></url>
-  <url><loc>https://example.com/login.html</loc></url>
-  <url><loc>https://example.com/registration.html</loc></url>
-  <url><loc>https://example.com/download.html</loc></url>
-  <url><loc>https://example.com/casino.html</loc></url>
-  <url><loc>https://example.com/bonus.html</loc></url>
-  <url><loc>https://example.com/bets.html</loc></url>
+  <url><loc>https://mostbet-casinobet.vercel.app/index.html</loc></url>
+  <url><loc>https://mostbet-casinobet.vercel.app/official-site.html</loc></url>
+  <url><loc>https://mostbet-casinobet.vercel.app/zerkalo.html</loc></url>
+  <url><loc>https://mostbet-casinobet.vercel.app/login.html</loc></url>
+  <url><loc>https://mostbet-casinobet.vercel.app/registration.html</loc></url>
+  <url><loc>https://mostbet-casinobet.vercel.app/download.html</loc></url>
+  <url><loc>https://mostbet-casinobet.vercel.app/casino.html</loc></url>
+  <url><loc>https://mostbet-casinobet.vercel.app/bonus.html</loc></url>
+  <url><loc>https://mostbet-casinobet.vercel.app/bets.html</loc></url>
 </urlset>
